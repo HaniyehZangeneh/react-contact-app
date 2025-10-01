@@ -1,0 +1,15 @@
+.container {
+  margin: 50px 0;
+  text-align: center;
+}
+
+.container h1 {
+  color: #304ffe;
+  margin-bottom: 20px;
+}
+
+.container p {
+  color: gray;
+  font-weight: bolder;
+  font-size: 1.1rem;
+}

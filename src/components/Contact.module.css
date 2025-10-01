@@ -1,0 +1,140 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-shadow: #304ffe25 0px 7px 29px 0px;
+  margin-bottom: 20px;
+  background-color: #fff;
+  border-radius: 20px;
+}
+
+.form input {
+  width: 45%;
+  padding: 10px;
+  border: 2px solid #eaeaea;
+  border-radius: 10px;
+  color: #304ffe;
+  font-size: 1rem;
+  margin: 10px;
+}
+
+.form input:focus {
+  outline: none;
+  border: 2px solid #304ffe;
+}
+
+.form button {
+  width: calc(90% + 20px);
+  height: 40px;
+  padding: 10px;
+  margin: 10px 0;
+  cursor: pointer;
+  background-color: #304ffe;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.form button:hover {
+  box-shadow: #0c2ad487 0px 7px 29px 0px;
+}
+
+.alert {
+  position: absolute;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: 500px;
+  border-radius: 10px;
+  z-index: 9999;
+  border: 2px solid rgb(252, 40, 40);
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(252, 40, 40, 0.3);
+  padding: 30px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.alert p {
+  color: rgb(252, 40, 40);
+  background-color: #fff;
+}
+
+.alert span {
+  background-color: rgb(252, 40, 40);
+  color: #fff;
+  padding: 3px 8px;
+  font-weight: bolder;
+  border-radius: 50%;
+  position: absolute;
+  right: -10px;
+  top: -10px;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.deletePermission {
+  position: absolute;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: 500px;
+  border-radius: 10px;
+  z-index: 9999;
+  border: 2px solid #304ffe;
+  background-color: #fff;
+  padding: 30px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.deletePermission p {
+  color: #000;
+  background-color: #fff;
+}
+
+.buttons {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  background-color: #fff;
+}
+
+.yesButton {
+  border: none;
+  background-color: rgb(89, 143, 2);
+  padding: 10px 50px;
+  border-radius: 10px;
+  color: #eaeaea;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.noButton {
+  border: none;
+  background-color: rgb(252, 40, 40);
+  padding: 10px 50px;
+  border-radius: 10px;
+  color: #eaeaea;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+@media (max-width: 500px) {
+  .form input {
+    width: 90%;
+  }
+  .form button {
+    width: 90%;
+  }
+}
