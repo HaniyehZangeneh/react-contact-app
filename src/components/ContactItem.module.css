@@ -2,11 +2,12 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #f5f5f5;
+  background-color: #fff;
   color: #000;
   padding: 10px 20px;
   margin: 15px;
   border-radius: 10px;
+  font-weight: 550;
 }
 
 .item p {
@@ -19,7 +20,7 @@
   font-size: 1.3rem;
   text-align: center;
   margin-right: 10px;
-  background-color: #fff;
+  background-color: #6c81fc;
   width: 35px;
   height: 35px;
   list-style: none;
@@ -30,7 +31,7 @@
   width: 35px;
   height: 35px;
   font-size: 1.1rem;
-  background-color: #fff;
+  background-color: #6c81fc;
   border: none;
   border-radius: 50%;
   cursor: pointer;

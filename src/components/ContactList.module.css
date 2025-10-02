@@ -9,21 +9,22 @@
 }
 
 .message {
-  background-color: #f5f5f5;
+  background-color: #fff;
   height: 100px;
   line-height: 100px;
   text-align: center;
   margin-top: 20px;
   border-radius: 15px;
-  color: #6b6b6f;
+  color: #545455;
   font-size: 1.2rem;
   font-weight: 500;
+  border: 2px solid #304ffe;
 }
 
 .contacts {
-  border: 2px solid #f5f5f5;
   list-style: none;
   margin-top: 20px;
   padding: 5px;
   border-radius: 15px;
+  border: 2px solid #304ffe;
 }
